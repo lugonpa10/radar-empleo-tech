@@ -41,7 +41,7 @@ Aún no hay. Añade aquí cada comando de compilar, probar o formatear en la mis
 1. Todo cambio parte de un issue con criterios de aceptación.
 2. Rama desde `main` actualizado: `tipo/numero-descripcion`, por ejemplo `feat/12-ranking-tecnologias`.
 3. PR pequeña que enlaza el issue. Nunca se hace push directo a `main`.
-4. CI en verde y squash merge.
+4. CI en verde y squash merge. Las ramas fusionadas no se borran, y tampoco se reutilizan: el siguiente cambio sale de `main`.
 
 ## Terminado significa
 
