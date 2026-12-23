@@ -52,7 +52,7 @@ Aún no hay. Añade aquí cada comando de compilar, probar o formatear en la mis
 
 ## Límites
 
-- El repositorio es público: ningún secreto, correo personal ni cadena de conexión real.
+- El repositorio es privado por ahora, pero será público con todo su historial: ningún secreto, correo personal ni cadena de conexión real.
 - No hacer scraping de LinkedIn. Los datos se introducen a mano, con fecha, fuente y enlace.
 - Una cifra como "3000+" es un mínimo y se marca como tal. No inventar ni estimar datos.
 - No crear recursos de Azure con coste sin aprobación expresa.
