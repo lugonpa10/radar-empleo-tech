@@ -1,0 +1,32 @@
+fecha,fuente,ambito,termino,ofertas,es_minimo,url
+2026-12-23,LinkedIn,España,Java,5000,true,https://es.linkedin.com/jobs/java-empleos
+2026-12-23,LinkedIn,España,React,3000,true,https://es.linkedin.com/jobs/react-empleos
+2026-12-23,LinkedIn,España,Desarrollador Full Stack,3000,true,https://es.linkedin.com/jobs/desarrollador-full-stack-empleos
+2026-12-23,LinkedIn,España,.NET Developer,908,false,https://es.linkedin.com/jobs/.net-developer-empleos
+2026-11,Tecnoempleo,España,Java,1297,false,https://blog.tecnoempleo.com/candidatos/2026/23613/empleo-it-en-espana-en-noviembre-de-2026/
+2026-11,Tecnoempleo,España,Python,1120,false,https://blog.tecnoempleo.com/candidatos/2026/23613/empleo-it-en-espana-en-noviembre-de-2026/
+2026-11,Tecnoempleo,España,SQL,934,false,https://blog.tecnoempleo.com/candidatos/2026/23613/empleo-it-en-espana-en-noviembre-de-2026/
+2026-11,Tecnoempleo,España,AWS,722,false,https://blog.tecnoempleo.com/candidatos/2026/23613/empleo-it-en-espana-en-noviembre-de-2026/
+2026-11,Tecnoempleo,España,SAP,533,false,https://blog.tecnoempleo.com/candidatos/2026/23613/empleo-it-en-espana-en-noviembre-de-2026/
+2026-11,Tecnoempleo,España,Azure,482,false,https://blog.tecnoempleo.com/candidatos/2026/23613/empleo-it-en-espana-en-noviembre-de-2026/
+2026-09,Tecnoempleo,España,Java,1336,false,https://blog.tecnoempleo.com/candidatos/2026/23589/empleo-it-en-espana-en-septiembre-de-2026/
+2026-09,Tecnoempleo,España,Python,1131,false,https://blog.tecnoempleo.com/candidatos/2026/23589/empleo-it-en-espana-en-septiembre-de-2026/
+2026-09,Tecnoempleo,España,SQL,934,false,https://blog.tecnoempleo.com/candidatos/2026/23589/empleo-it-en-espana-en-septiembre-de-2026/
+2026-09,Tecnoempleo,España,AWS,684,false,https://blog.tecnoempleo.com/candidatos/2026/23589/empleo-it-en-espana-en-septiembre-de-2026/
+2026-09,Tecnoempleo,España,SAP,569,false,https://blog.tecnoempleo.com/candidatos/2026/23589/empleo-it-en-espana-en-septiembre-de-2026/
+2026-09,Tecnoempleo,España,Angular,501,false,https://blog.tecnoempleo.com/candidatos/2026/23589/empleo-it-en-espana-en-septiembre-de-2026/
+2026-02,findjobs.dev,Global,Python,19670,false,https://findjobs.dev/insights/tech-stacks
+2026-02,findjobs.dev,Global,AWS,16813,false,https://findjobs.dev/insights/tech-stacks
+2026-02,findjobs.dev,Global,CI/CD,13686,false,https://findjobs.dev/insights/tech-stacks
+2026-02,findjobs.dev,Global,Java,11132,false,https://findjobs.dev/insights/tech-stacks
+2026-02,findjobs.dev,Global,Kubernetes,10970,false,https://findjobs.dev/insights/tech-stacks
+2026-02,findjobs.dev,Global,React,10736,false,https://findjobs.dev/insights/tech-stacks
+2026-02,findjobs.dev,Global,Go,10696,false,https://findjobs.dev/insights/tech-stacks
+2026-02,findjobs.dev,Global,SQL,9636,false,https://findjobs.dev/insights/tech-stacks
+2026-02,findjobs.dev,Global,TypeScript,9345,false,https://findjobs.dev/insights/tech-stacks
+2026-02,findjobs.dev,Global,Azure,9044,false,https://findjobs.dev/insights/tech-stacks
+2026-02,findjobs.dev,Global,Docker,8843,false,https://findjobs.dev/insights/tech-stacks
+2026-02,findjobs.dev,Global,JavaScript,7483,false,https://findjobs.dev/insights/tech-stacks
+2026-02,findjobs.dev,Global,GCP,7450,false,https://findjobs.dev/insights/tech-stacks
+2026-02,findjobs.dev,Global,PostgreSQL,6630,false,https://findjobs.dev/insights/tech-stacks
+2026-02,findjobs.dev,Global,Terraform,5896,false,https://findjobs.dev/insights/tech-stacks
