@@ -1,8 +1,10 @@
 # Radar de empleo tech
 
+[![CI](https://github.com/lugonpa10/radar-empleo-tech/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lugonpa10/radar-empleo-tech/actions/workflows/ci.yml)
+
 Qué tecnologías piden las empresas en España y cómo evoluciona esa demanda, junto con la bitácora de cómo se construye esta web.
 
-> **Estado:** en construcción, fase 0. Todavía no hay versión publicada.
+> **Estado:** en construcción, fase 1. Todavía no hay versión publicada.
 
 ## Por qué existe
 
@@ -14,7 +16,7 @@ ASP.NET Core (.NET 10), SQL Server, React con TypeScript, GitHub Actions y Azure
 
 ## Hoja de ruta
 
-- [ ] **0. Cimientos:** repositorio, normas de trabajo y datos de mercado
+- [x] **0. Cimientos:** repositorio, normas de trabajo y datos de mercado
 - [ ] **1. API:** esqueleto e integración continua
 - [ ] **2. Base de datos:** modelo, migraciones y datos iniciales
 - [ ] **3. Front:** radar, detalle de tecnología y bitácora

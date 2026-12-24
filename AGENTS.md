@@ -4,7 +4,7 @@ Web pública que muestra qué tecnologías piden las empresas en España y cómo
 
 ## Estado
 
-Fase 1, API e integración continua. `backend/` tiene una API mínima; todavía no hay código en `frontend/` ni `infra/`. Actualiza esta sección al cerrar cada fase.
+Fase 1, API e integración continua. `backend/` tiene una API mínima y la CI la comprueba en cada PR (`.github/workflows/ci.yml`); todavía no hay código en `frontend/` ni `infra/`. Actualiza esta sección al cerrar cada fase.
 
 ## Stack
 
@@ -64,7 +64,7 @@ Añade aquí cada comando nuevo en la misma PR que lo haga funcionar.
 
 ## Límites
 
-- El repositorio es privado por ahora, pero será público con todo su historial: ningún secreto, correo personal ni cadena de conexión real.
+- El repositorio es público, con todo su historial: ningún secreto, correo personal ni cadena de conexión real.
 - No hacer scraping de LinkedIn. Los datos se introducen a mano, con fecha, fuente y enlace.
 - Una cifra como "3000+" es un mínimo y se marca como tal. No inventar ni estimar datos.
 - No crear recursos de Azure con coste sin aprobación expresa.

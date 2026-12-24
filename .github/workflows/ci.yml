@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v7
+
+      - name: Instalar .NET
+        uses: actions/setup-dotnet@v6
+        with:
+          global-json-file: global.json
+
+      - name: Comprobar el formato
+        run: dotnet format backend/Radar.slnx --verify-no-changes
+
+      - name: Compilar
+        run: dotnet build backend/Radar.slnx --configuration Release
+
+      - name: Probar
+        run: dotnet test backend/Radar.slnx --configuration Release --no-build
