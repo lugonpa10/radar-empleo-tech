@@ -4,7 +4,7 @@ Web pública que muestra qué tecnologías piden las empresas en España y cómo
 
 ## Estado
 
-Fase 0, cimientos. Todavía no hay código en `backend/`, `frontend/` ni `infra/`. Actualiza esta sección al cerrar cada fase.
+Fase 1, API e integración continua. `backend/` tiene una API mínima; todavía no hay código en `frontend/` ni `infra/`. Actualiza esta sección al cerrar cada fase.
 
 ## Stack
 
@@ -27,7 +27,19 @@ El porqué está en `docs/decisiones/`.
 
 ## Comandos
 
-Aún no hay. Añade aquí cada comando de compilar, probar o formatear en la misma PR que lo haga funcionar.
+Desde la raíz del repositorio:
+
+```sh
+dotnet run --project backend/src/Radar.Api               # arranca en http://localhost:5053
+dotnet build backend/Radar.slnx                          # compila
+dotnet test backend/Radar.slnx                           # prueba
+dotnet format backend/Radar.slnx                         # formatea
+dotnet format backend/Radar.slnx --verify-no-changes     # comprueba el formato
+```
+
+En desarrollo, el documento OpenAPI está en `/openapi/v1.json`. El health check, en `/health`.
+
+Añade aquí cada comando nuevo en la misma PR que lo haga funcionar.
 
 ## Convenciones
 
