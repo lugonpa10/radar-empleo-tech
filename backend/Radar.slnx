@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Radar.Api/Radar.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Radar.Api.Tests/Radar.Api.Tests.csproj" />
+  </Folder>
+</Solution>
